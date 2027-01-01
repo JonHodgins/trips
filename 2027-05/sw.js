@@ -2,7 +2,7 @@
 // worker active if even one required page fails to download.
 // The trip's own prefix, so this cache never meets another trip's Fieldbook cache on the same web address.
 var PREFIX='fieldbook-tu:'+self.registration.scope+':';
-var SHELL=PREFIX+'shell-cc32d95509a061cc36d4', TILES=PREFIX+'tiles-v1', TILE_LIMIT=4000;
+var SHELL=PREFIX+'shell-e17d99c7eccb221dffbc', TILES=PREFIX+'tiles-v1', TILE_LIMIT=4000;
 var PUBLISHED=true;
 var FILES=['./','index.html','map.html','index.enc', 'map.enc','mark.svg','landscape.svg',
   'manifest.webmanifest','icon-180.png','icon-512.png','_next/static/css/index.CR9cs5DH.css'];
